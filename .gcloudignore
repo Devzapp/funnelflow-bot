@@ -1,0 +1,14 @@
+# Contexto enviado ao Cloud Build (gcloud run deploy --source).
+# IMPORTANTE: quando este arquivo existe, o gcloud NÃO usa mais o .gitignore.
+# Por isso o .env.production (valores PÚBLICOS de build: URL + anon key) precisa
+# ficar de fora das exclusões — senão o Vite builda sem a URL do Supabase.
+.git
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+supabase/.branches
+supabase/.temp
+npm-debug.log*
+.DS_Store
